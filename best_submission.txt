@@ -1,0 +1,3 @@
+Đây là notebook đạt được kết quả cao nhất đã được tụi em public trên Kaggle:
+
+Notebook sử dụng feature engineering + LightGBM: https://www.kaggle.com/code/minhkhoathi/fitus-double-k

@@ -1,0 +1,21 @@
+Ngoài các file tụi em đã để trong folder source, thầy cũng có thể xem các file đó đã được tụi em public trên Kaggle ạ:
+
+Notebook benchmark các model để lựa chọn model finetune: https://www.kaggle.com/code/minhkhoathi/semeval-2026-2
+
+Notebook sử dụng fine-tuned CodeBERT + classification head: https://www.kaggle.com/code/volekaikai/semeval
+
+Notebook sử dụng fine-tuned CodeBERT + LightGBM: https://www.kaggle.com/code/deussol/semeval
+
+Notebook sử dụng fine-tuned GraphCodeBERT + CatBoost: https://www.kaggle.com/code/minhkhoathi/fine-tune-graphcodebert-catboost
+
+Notebook sử dụng fine-tuned GraphCodeBERT + XGBoost: https://www.kaggle.com/code/minhkhoathi/fine-tune-graphcodebert-xgboost-final
+
+Notebook sử dụng fine-tuned GraphCodeBERT + Logistic Regression: https://www.kaggle.com/code/minhkhoathi/fine-tune-graphcodebert-logisticregression
+
+Notebook sử dụng fine-tuned GraphCodeBERT + LightGBM: https://www.kaggle.com/code/minhkhoathi/fine-tune-graphcodebert-lightgbm
+
+Notebook sử dụng fine-tuned GraphCodeBERT + LinearSVM: https://www.kaggle.com/code/minhkhoathi/fine-tune-graphcodebert-linearsvm
+
+Notebook sử dụng fine-tuned GraphCodeBERT + classification head: https://www.kaggle.com/code/minhkhoathi/fine-tune-graphcodebert-classification-head
+
+Notebook sử dụng feature engineering + LightGBM: https://www.kaggle.com/code/minhkhoathi/fitus-double-k
